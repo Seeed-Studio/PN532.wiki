@@ -4,5 +4,6 @@ This is a list of devices supported by PN532 library to communicate with Arduino
 + Nexus 7
 + Nexus 5
 + Galaxy S3
++ Nexus 4
 
 If you have a new device supported by this library, please add it to the list.
