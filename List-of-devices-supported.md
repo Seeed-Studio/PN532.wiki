@@ -7,5 +7,6 @@ This is a list of devices supported by PN532 library to communicate with Arduino
 + Nexus 4
 + Nexus 10
 + Galaxy Note 2
++ LG G4
 
 If you have a new device supported by this library, please add it to the list.
